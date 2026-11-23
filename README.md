@@ -247,14 +247,6 @@ Seluruh fitur utama (kalkulator geodesik, analisis denah, glosarium adat, dan un
 
 ---
 
-## Team Members
-
-| Nama Anggota | Asal Institusi | Kontak Email |
-| :--- | :--- | :--- |
-| **Irfan Dwi Rangga Putra** | Universitas Duta Bangsa Surakarta | irfandwiranggap@gmail.com |
-| **Pradipta Arya Setya** | Universitas Duta Bangsa Surakarta | pradiptaaryasty@gmail.com |
-
----
 
 ## Lisensi & Dokumentasi Terkait
 
