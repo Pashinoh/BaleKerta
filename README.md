@@ -221,13 +221,6 @@ curl http://localhost:8000/api/presets/preset_1_pass
 
 ---
 
-## Deployment URL
-
-- **URL Aplikasi Web (Production):** [`https://balekerta.web.id`](https://balekerta.web.id)
-- **Dokumentasi API Backend (Swagger UI):** [`https://balekerta.web.id/docs`](https://balekerta.web.id/docs)
-
----
-
 ## Demo Account
 
 Aplikasi **BaleKerta tidak memerlukan login/autentikasi**. 
