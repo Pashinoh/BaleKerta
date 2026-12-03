@@ -1,7 +1,6 @@
 # BaleKerta
 
 > Engine Pra-Pemeriksaan Kepatuhan Tata Ruang Adat Bali Berbasis AI Vision dan Geospasial  
-> **Bali DigiFest 2026 | AI Web Innovation Challenge (Kategori: Bali Smart Society)**
 
 [![Next.js](https://img.shields.io/badge/Frontend-Next.js%2014-black?logo=next.js)](https://nextjs.org/)
 [![FastAPI](https://img.shields.io/badge/Backend-FastAPI-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
